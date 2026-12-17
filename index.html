@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aadil Saiyed - Creative Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- CSS ulash -->
+    <link rel="stylesheet" href="portfoli.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        <!-- Yuqori qism (Top Bar & Hamburger) -->
+        <nav class="navbar">
+            <div class="nav-brand">CREATIVE PORTFOLIO</div>
+            
+            <!-- Desktop uchun o'ng tarafdagi yozuv -->
+            <div class="nav-tagline">UI / UX &bull; WEB &bull; BRANDING</div>
+
+            <!-- Mobil ekranlar uchun Hamburger tugmasi -->
+            <button class="hamburger" id="hamburgerBtn" aria-label="Menyu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Mobil ochiladigan menyu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#about"><span>01</span> ABOUT ME</a>
+                <a href="#skills"><span>02</span> SKILLS</a>
+                <a href="#projects"><span>03</span> PROJECTS</a>
+                <a href="#experience"><span>04</span> EXPERIENCE</a>
+                <a href="#contact"><span>05</span> CONTACT</a>
+            </div>
+        </nav>
+
+        <!-- Asosiy Hero Markaziy Qism -->
+        <div class="hero-main">
+            <!-- Katta Fon Sarlavhasi -->
+            <h1 class="giant-title">
+                <span class="title-light">PORT</span><span class="title-dark">FOLIO</span>
+            </h1>
+
+            <!-- Chap tarafdagi shior -->
+            <div class="left-motto">
+                <p>DESIGNING<br>IDEAS<br>INTO<br>MEANINGFUL<br>EXPERIENCES.</p>
+            </div>
+
+            <!-- Markazdagi Portret Rasm -->
+            <div class="portrait-container">
+                <!-- O'zingizning shaffof fonli (PNG) rasmingizni shu yerga qo'ying -->
+                <img src="kars.jpg" alt="Aadil Saiyed" class="portrait-img">
+            </div>
+
+            <!-- O'ng tarafdagi Ism va Tavsif -->
+            <div class="right-info">
+                <div class="name-wrapper">
+                    <span class="script-name">Aadil</span>
+                    <h2 class="last-name">SAIYED</h2>
+                </div>
+                <p class="role-title">UI/UX &amp; WEB DESIGNER</p>
+                <p class="bio-text">
+                    I design clean, modern and<br>
+                    user-focused digital experiences<br>
+                    that help brands communicate,<br>
+                    engage and grow.
+                </p>
+            </div>
+        </div>
+
+        <!-- Pastki Qiya Qism (Explore & Menyular) -->
+        <div class="hero-bottom">
+            <div class="bottom-container">
+                
+                <!-- Chap: Explore menyu ro'yxati -->
+                <div class="explore-block">
+                    <div class="explore-vertical">EXPLORE</div>
+                    <ul class="explore-list">
+                        <li><a href="#about"><span class="num">01</span> <span class="text">ABOUT ME</span></a></li>
+                        <li><a href="#skills"><span class="num">02</span> <span class="text">SKILLS</span></a></li>
+                        <li><a href="#projects"><span class="num">03</span> <span class="text">PROJECTS</span></a></li>
+                        <li><a href="#experience"><span class="num">04</span> <span class="text">EXPERIENCE</span></a></li>
+                        <li><a href="#contact"><span class="num">05</span> <span class="text">CONTACT</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Markaz: Qo'lyozma shior -->
+                <div class="center-script">
+                    <span>Design</span>
+                    <span>Build</span>
+                    <span>Create</span>
+                </div>
+
+                <!-- O'ng: Kalit so'zlar va Interaktiv Globus SVG -->
+                <div class="right-globe-block">
+                    <div class="keywords">
+                        <span>IDEAS</span>
+                        <span>DESIGNS</span>
+                        <span>BRANDS</span>
+                        <span>EXPERIENCES</span>
+                    </div>
+                    
+                    <!-- Interaktiv Globus SVG -->
+                    <a href="#projects" class="globe-svg-wrapper" title="Loyihalarni ko'rish">
+                        <svg class="globe-icon" viewBox="0 0 64 64" fill="none" xmlns="http://w3.org">
+                            <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="1.5"/>
+                            <ellipse cx="32" cy="32" rx="14" ry="28" stroke="currentColor" stroke-width="1.5"/>
+                            <line x1="4" y1="32" x2="60" y2="32" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M8 18C15 21 23 22 32 22C41 22 49 21 56 18" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M8 46C15 43 23 42 32 42C41 42 49 43 56 46" stroke="currentColor" stroke-width="1.5"/>
+                            <line x1="32" y1="4" x2="32" y2="60" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobil menyu ishlashi uchun kichik JS -->
+    <script>
+        const hamburgerBtn = document.getElementById('hamburgerBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        hamburgerBtn.addEventListener('click', () => {
+            hamburgerBtn.classList.toggle('active');
+            mobileMenu.classList.toggle('open');
+        });
+
+        // Menyu bosilganda yopilishi uchun
+        document.querySelectorAll('.mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburgerBtn.classList.remove('active');
+                mobileMenu.classList.remove('open');
+            });
+        });
+    </script>
+        <!-- 2-BO'LIM: ABOUT ME SECTION -->
+    <section id="about" class="about-section">
+        <!-- Orqa fondagi geometrik qizil burchak va chiziqli globus SVG -->
+        <div class="about-bg-shapes">
+            <div class="red-triangle"></div>
+            <svg class="wireframe-globe" viewBox="0 0 200 200" fill="none" xmlns="http://w3.org">
+                <circle cx="100" cy="100" r="95" stroke="currentColor" stroke-width="1"/>
+                <ellipse cx="100" cy="100" rx="65" ry="95" stroke="currentColor" stroke-width="1"/>
+                <ellipse cx="100" cy="100" rx="35" ry="95" stroke="currentColor" stroke-width="1"/>
+                <ellipse cx="100" cy="100" rx="95" ry="65" stroke="currentColor" stroke-width="1"/>
+                <ellipse cx="100" cy="100" rx="95" ry="35" stroke="currentColor" stroke-width="1"/>
+                <line x1="5" y1="100" x2="195" y2="100" stroke="currentColor" stroke-width="1"/>
+                <line x1="100" y1="5" x2="100" y2="195" stroke="currentColor" stroke-width="1"/>
+            </svg>
+        </div>
+
+        <div class="about-container">
+            <!-- Yuqori o'ng burchak: Freelance status -->
+            <div class="about-top-bar">
+                <div class="freelance-badge">
+                    <span>AVAILABLE<br>FOR FREELANCE</span>
+                    <span class="status-dot"></span>
+                </div>
+            </div>
+
+            <!-- O'rta asosiy qism: Ism va Portret -->
+            <div class="about-main-grid">
+                <!-- Chap: HELLO I'M AADIL SAIYED -->
+                <div class="about-intro">
+                    <p class="hello-text">HELLO<br>I'M</p>
+                    <h2 class="about-giant-name">
+                        <span class="name-cream">AADIL</span>
+                        <span class="name-red">SAIYED</span>
+                    </h2>
+                </div>
+
+                <!-- O'ng: Ko'zoynakli Portret -->
+                <div class="about-portrait-box">
+                    <!-- O'zingizning ikkinchi rasmingizni shu yerga qo'ying -->
+                    <img src="https://unsplash.com" alt="Aadil Saiyed Portrait" class="about-portrait-img">
+                </div>
+            </div>
+
+            <!-- Pastki qism: Yo'nalishlar, Bio matn, Ijtimoiy tarmoqlar va Imzo -->
+            <div class="about-bottom-grid">
+                <!-- Chap ustun: Kasblar va Let's Connect -->
+                <div class="about-left-col">
+                    <div class="specialties">
+                        <p>UI/UX</p>
+                        <p>WEB DESIGN</p>
+                        <p>BRANDING</p>
+                        <div class="short-line"></div>
+                    </div>
+
+                    <div class="social-connect">
+                        <span class="connect-label">LET'S CONNECT</span>
+                        <span class="connect-line"></span>
+                        <div class="social-icons">
+                            <!-- LinkedIn SVG -->
+                            <a href="#" class="social-btn" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M8 11v5M8 8v.01M12 16v-5c0-1.5 4-1.5 4 0v5"/>
+                                </svg>
+                            </a>
+                            <!-- Instagram SVG -->
+                            <a href="#" class="social-btn" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <rect x="7.5" y="7.5" width="9" height="9" rx="2"/>
+                                    <circle cx="12" cy="12" r="2"/>
+                                    <circle cx="14.8" cy="9.2" r="0.5" fill="currentColor"/>
+                                </svg>
+                            </a>
+                            <!-- Behance SVG -->
+                            <a href="#" class="social-btn" aria-label="Behance">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M7.5 9.5h2.5a1.2 1.2 0 0 1 0 2.4H7.5V9.5zm0 2.4h2.8a1.3 1.3 0 0 1 0 2.6H7.5v-2.6zM13.5 13h3.5a1.75 1.75 0 1 0-3.5 0zm0 0a1.75 1.75 0 0 0 3 1.2M14 9.5h2.5"/>
+                                </svg>
+                            </a>
+                            <!-- Email SVG -->
+                            <a href="#contact" class="social-btn" aria-label="Email">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <rect x="7" y="8.5" width="10" height="7" rx="1"/>
+                                    <path d="M7.5 9l4.5 3.5L16.5 9"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- O'rta ustun: Tavsif matni -->
+                <div class="about-bio-col">
+                    <p>
+                        I'm a designer who loves turning ideas into simple, elegant and impactful designs.<br>
+                        I focus on minimal aesthetics, clean interfaces and real user needs to create meaningful visual experiences.
+                    </p>
+                </div>
+
+                <!-- O'ng ustun: Qo'lyozma imzo -->
+                <div class="about-signature-col">
+                    <span class="signature-text">Aadil Saiyed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
